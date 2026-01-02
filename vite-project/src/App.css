@@ -1,0 +1,70 @@
+
+nav {
+  background-color: rgb(44,30, 242);
+  color:rgb(218, 213, 213);
+  padding: 15px;
+  text-align: center;
+}
+.container {
+  background-color: rgb(255,236,226);
+  width: 70%;
+  margin: auto;
+  min-height: 100vh;
+  padding: 5vmax 8vmax;
+  box-sizing: border-box;
+  
+}
+.container > form {
+  display: flex;
+  flex-direction: column;
+}
+input ,textarea,button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin: 10px, 0;
+
+
+}
+button {
+  border:none;
+cursor: pointer;
+background-color: rgb(13, 13, 13);
+color: white;
+}
+
+.container > h1 {
+  color: rgb(13, 13, 13);
+  text-align: center;
+  margin: 10px 0;
+
+}
+
+.task {
+  background-color: white;
+  align-items: center;
+  padding: 10px;
+  border-radius: 5px;
+  display:flex;
+  margin :20px,0;
+}
+.task >div{
+  width: 100%;
+}
+.task span {
+  color:black;
+}
+.task >button {
+  border-radius: 100%;
+  width: 30px;
+  height: 30px;
+  font-size: 1.6rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.task >button:hover {
+  background-color: red;
+
+}
